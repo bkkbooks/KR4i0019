@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4i0019/WYG/v1/juan/2
+seq: 2
+front:
+  text: 藏海詩話考證第一頁前三行案明不虧不似人姓名夷堅志載南
+  hash: sha256:ddcbd1232b2792cb101d5425c35a1277ca6ca5bae672405e6a6488ae11242085
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4i0019_WYG_002-1a, image: WYG1479/WYG1479-0011c.png}
+body:
+  text: 宋初有華亭普照寺僧惠明能詩疑不虧為明之字猶惠洪字覺範詩家即謂之洪覺範宋時於僧有此稱也謹附識於此第一頁後七行案五言不如四言七言又其靡也乃李白之語此用其説而没其名謹附識於此第三頁前五行案竹影句乃韓愈詩竹日句乃杜甫詩此不標其名而下接以此荆公詩云云殊未明晰謹附識於此第五頁前六行案此處語意不明以文義推之當作蘇黄之妙處可以用功夫體學杜之妙處恐難到用功多而效少疑舊本佚脱六字謹附識於此第五頁後三行案子由叙陶詩云云乃蘇軾之語謹附識於此第六頁後六行案䨇使以下有脱文無别本可以校補姑仍其舊謹附識於此十二頁前二行案参寥以下當自為一條原本誤合為一謹附識於此十三頁前一行案筍根以下文不相屬當别是一條盖辨惠洪冷齋夜話解杜詩之悞也謹附識於此
+  hash: sha256:6070442d32271c0f5c7d30c952f12c4d8ddb57397d730842bc07dcf9eeb5063c
+metadata:
+  title: 藏海詩話
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:44:45.584738'
+  juan_title: 考證
+  source:
+    repository: kanripo
+    path: KR4i0019/KR4i0019_002.txt
+hash: sha256:2a0987e66589d900b47ce40fe96533ff95df882c3dfa41699b65d68c0045e238
