@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4i0019/v1
 canonical_location: https://kanripo.org/bkk/KR4i0019/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 藏海詩話
   date: '2015-08-25 00:44:45.584738'
@@ -16,27 +16,49 @@ entity_encoding:
   identifier: bkk:encoding/kanripo-pua-v1
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 editions:
-- {short: WYG, label: 【四庫全書・文淵閣】}
+- short: WYG
+  label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4i0019_000.yaml, hash: 'sha256:c8df7b1568bebbaf32e861abfc66f2fd8ed1f964abc8d3c8638ec3dfc499adbb'}
-  - {seq: 1, filename: KR4i0019_001.yaml, hash: 'sha256:e94993bd74cfbff41ab2eb48393b83e25f8450613cc3fc172b660ef06b8aa70e'}
-  - {seq: 2, filename: KR4i0019_002.yaml, hash: 'sha256:494f634f19aece7a2c542a7d58fd69579bb5f9a450c82442ef9f25b17b41c0b7'}
+  - {seq: 0, filename: KR4i0019_000.yaml, hash: 'sha256:c9ab7022b8e9d9fde0f57aa5e5d70ecbab76eb28293543a13ca40818a9eb3951'}
+  - {seq: 1, filename: KR4i0019_001.yaml, hash: 'sha256:0fb8d4ebf8805d5f06e8cec7a1d942afd768be231f57c79ed0d1e09c716cc51f'}
+  - {seq: 2, filename: KR4i0019_002.yaml, hash: 'sha256:8fe0fa4cf6efc12d42b20d3a5af927b1c0046837ca07be4870149408a434e2c9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4i0019_000.markers.yaml, hash: 'sha256:c0adb5bbf212bf2e73ede75d4e605a7359aaaa08e510e6b531455a29497b1a85'}
-  - {seq: 1, role: markers, filename: assets/KR4i0019_001.markers.yaml, hash: 'sha256:1513a0732a97e8a0fa7eb8c35a6ba1bd65b1b6d1317181ecd5c476f04e250933'}
-  - {seq: 2, role: markers, filename: assets/KR4i0019_002.markers.yaml, hash: 'sha256:132ea1894a458b11391d673d0f835b7beef16105560b94d07ce7e4814a61028a'}
+  - {seq: 0, role: markers, filename: assets/KR4i0019_000.markers.yaml, hash: 'sha256:95ecf35eed1504b7dd5874761d2bb65238956ab848af868b93a559b46e969197'}
+  - {seq: 1, role: markers, filename: assets/KR4i0019_001.markers.yaml, hash: 'sha256:fe335f8adc31dab94ca0e8ba9c896237a48abfa6ec3ede68bf14f455d40e42a9'}
+  - {seq: 2, role: markers, filename: assets/KR4i0019_002.markers.yaml, hash: 'sha256:7f0212ddcf012bb53a0192bf69a98da180ba09e230cf010eda04f7bc6851a2be'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4i0019_WYG_000-1a, span: [body, 0, 465]}
+- ref:
+    seq: 0
+    marker_id: KR4i0019_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 465
   label: 提要
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4i0019_WYG_001-1a, span: [body, 0, 5197]}
+- ref:
+    seq: 1
+    marker_id: KR4i0019_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5197
   label: 藏海詩話
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4i0019_WYG_002-1a, span: [body, 0, 306]}
+- ref:
+    seq: 2
+    marker_id: KR4i0019_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 306
   label: 考證
   type: section
   level: 1
-hash: sha256:9ef5a76781e4cbda2197f72087848f4ff4189a00c50eedb5e9076f70131ac117
+hash: sha256:04fbe6c94eb63f6fac96ec07536c1f55052b4bcf6a6a55ed84112a313580f870
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

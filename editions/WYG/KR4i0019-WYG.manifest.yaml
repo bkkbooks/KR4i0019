@@ -25,15 +25,33 @@ assets:
   - {seq: 1, role: markers, filename: assets/KR4i0019_001-WYG.markers.yaml, hash: 'sha256:2753f7e5301cbb36d8e17411dca0c692a3a84c6d3d3ef501f8a938241f52a28d'}
   - {seq: 2, role: markers, filename: assets/KR4i0019_002-WYG.markers.yaml, hash: 'sha256:3b552900feed905081f4af9331732533e2032cd2daf118ab7d376cdf2b87baef'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4i0019_WYG_000-1a, span: [body, 0, 465]}
+- ref:
+    seq: 0
+    marker_id: KR4i0019_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 465
   label: 提要
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4i0019_WYG_001-1a, span: [body, 0, 5197]}
+- ref:
+    seq: 1
+    marker_id: KR4i0019_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5197
   label: 藏海詩話
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4i0019_WYG_002-1a, span: [body, 0, 306]}
+- ref:
+    seq: 2
+    marker_id: KR4i0019_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 306
   label: 考證
   type: section
   level: 1
